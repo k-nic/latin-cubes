@@ -1,0 +1,31 @@
+{
+  "additional_audit": {
+    "affine_maps_checked": 322560,
+    "block_stabilizer_maps_checked": 9216,
+    "command": "python3 audit.py",
+    "frame_actions_checked_by_literal_enumeration": 37,
+    "log": "audit.log",
+    "status": "PASS"
+  },
+  "date": "2026-10-30",
+  "full_verification": {
+    "command": "python3 verify.py",
+    "log": "verify.log",
+    "status": "PASS"
+  },
+  "negative_tests": {
+    "log": "negative-tests.log",
+    "status": "PASS",
+    "tests": [
+      "altered table rejected by checksum",
+      "altered table with updated checksum rejected by exact regeneration"
+    ]
+  },
+  "platform": "Linux x86_64",
+  "python": "3.12.14",
+  "scope": "Finite counts in the supplied draft's isometry-class reduction; geometric reduction is proved in the paper.",
+  "source_draft": {
+    "filename": "main(1).pdf",
+    "sha256": "23f4a8096d8ac1e99a9c46b9d01b7f9b22e5cdfe8f57f905bdefc87f1ee0d378"
+  }
+}

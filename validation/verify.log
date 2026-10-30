@@ -1,0 +1,37 @@
+Stored data checksums: OK
+Latin cubes: 55296 from 576 Latin squares
+Latin fixed-point table: 190 wreath-product types
+Gamma: 576 permutations; ker(sigma): 96 elements
+Frame action: sigma=(0, 1, 2), beta=(0, 1, 2, 3): 10000 rows
+Frame action: sigma=(0, 1, 2), beta=(1, 0, 2, 3): 1000 rows
+Frame action: sigma=(0, 1, 2), beta=(1, 0, 3, 2): 100 rows
+Frame action: sigma=(0, 1, 2), beta=(1, 2, 0, 3): 100 rows
+Frame action: sigma=(0, 1, 2), beta=(1, 2, 3, 0): 10 rows
+Frame action: sigma=(1, 0, 2), beta=(0, 1, 2, 3): 1296 rows
+Frame action: sigma=(1, 0, 2), beta=(1, 0, 2, 3): 360 rows
+Frame action: sigma=(1, 0, 2), beta=(1, 0, 3, 2): 100 rows
+Frame action: sigma=(1, 0, 2), beta=(1, 2, 0, 3): 36 rows
+Frame action: sigma=(1, 0, 2), beta=(1, 2, 3, 0): 10 rows
+Frame action: sigma=(1, 2, 0), beta=(0, 1, 2, 3): 256 rows
+Frame action: sigma=(1, 2, 0), beta=(1, 0, 2, 3): 64 rows
+Frame action: sigma=(1, 2, 0), beta=(1, 0, 3, 2): 16 rows
+Frame action: sigma=(1, 2, 0), beta=(1, 2, 0, 3): 40 rows
+Frame action: sigma=(1, 2, 0), beta=(1, 2, 3, 0): 4 rows
+N_G = 4072735713
+Affine actions: 4032 of 20160 linear maps processed
+Affine actions: 8064 of 20160 linear maps processed
+Affine actions: 12096 of 20160 linear maps processed
+Affine actions: 16128 of 20160 linear maps processed
+Affine actions: 20160 of 20160 linear maps processed
+N_W = 7690; N_A = 598
+N = 4072728621; elapsed 9.0 seconds
+Verified: latin_cubes.txt.gz
+Verified: latin_fixed.csv
+Verified: gamma.csv
+Verified: kernel_conjugacy.csv
+Verified: frame_burnside.csv
+Verified: affine_burnside.csv
+Verified: block_stabilizer_burnside.csv
+Verified: summary.json
+PASS: N_G - N_W + N_A = 4,072,728,621
+Scope: the finite counts in the paper's isometry-class reduction.

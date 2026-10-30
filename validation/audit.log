@@ -1,0 +1,4 @@
+Direct-rank audit: affine: 322560 maps, 598 orbits
+Direct-rank audit: block_stabilizer: 9216 maps, 7690 orbits
+Direct frame-action audit: 37 actions; all fixed-point counts agree
+AUDIT PASS (15.6 seconds)

@@ -1,0 +1,10 @@
+{
+  "affine_burnside.csv": "d38d9aefef47c34c126e90c7978342a7221a8474be5ba4749ec82b2d3fc19ee9",
+  "block_stabilizer_burnside.csv": "39c5ca0bee194814b8dcd46ca21d0620da8824f223f674a42b2c0cff87f797c5",
+  "frame_burnside.csv": "0c461e9417acdba8db16f859edebacd5ad02dd7660a3578e31210044a368ef5b",
+  "gamma.csv": "0df1faf1ee96519349b3ce12133e44d55fcba8d902b0aa1afd836e1d9ce0a533",
+  "kernel_conjugacy.csv": "36cbddb2871df536d5fe47cd42538ab4a29dac97eeaf7598aef2ff3c94f3d59d",
+  "latin_cubes.txt.gz": "719e2effdcce5c54defbecd9d100424dc1c2a33a7035e3f0ab0d66d2ab85cc0d",
+  "latin_fixed.csv": "717d6570a03d5471b23a8fc0c3dc6c079466a78ca57bb9434c9d3cd08bddccf5",
+  "summary.json": "5f99b061d67ff43df6e41f0779760c0e3f809bd810e6810cf21761bd3c3bc35b"
+}

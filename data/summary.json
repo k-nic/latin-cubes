@@ -1,0 +1,29 @@
+{
+  "affine": {
+    "burnside_numerator": 192890880,
+    "orbits": 598,
+    "order": 322560,
+    "rows": 11,
+    "weight_sum": 322560
+  },
+  "block_stabilizer": {
+    "burnside_numerator": 70871040,
+    "orbits": 7690,
+    "order": 9216,
+    "rows": 8,
+    "weight_sum": 9216
+  },
+  "format_version": 1,
+  "formula": "N = N_G - N_W + N_A",
+  "frame": {
+    "burnside_numerator": 49811962573810040832,
+    "orbits": 4072735713,
+    "order": 12230590464,
+    "rows": 13392,
+    "weight_sum": 12230590464
+  },
+  "gamma_order": 576,
+  "isometry_classes": 4072728621,
+  "latin_cubes": 55296,
+  "parameter_count": 7888395046188220416
+}
